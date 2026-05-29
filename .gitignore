@@ -1,1 +1,9 @@
 gabaritia.db
+
+*.db
+*.db-journal
+*.db-wal
+
+gabaritia
+
+*.log
